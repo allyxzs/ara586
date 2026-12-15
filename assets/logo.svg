@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="Logo do ARA 586">
+<rect x="88" y="18" width="16" height="156" fill="#6e4f2a" stroke="#4f3a1c" stroke-width="4"/>
+<path d="M20 34 h112 l26 20 l-26 20 h-112 Z" fill="#3e5a30" stroke="#2c4222" stroke-width="4"/>
+<text x="82" y="62" text-anchor="middle" font-family="Georgia,serif" font-size="21" font-weight="bold" fill="#eef3dd">586</text>
+<path d="M172 88 h-112 l-26 20 l26 20 h112 Z" fill="#8a6536" stroke="#4f3a1c" stroke-width="4"/>
+<path d="M52 116 q18 -14 36 0 q18 14 36 0" fill="none" stroke="#f7efda" stroke-width="5" stroke-dasharray="9 7" stroke-linecap="round"/>
+<circle cx="96" cy="156" r="24" fill="#fdf8ea" stroke="#b08a35" stroke-width="6"/>
+<path d="M96 138 l6 18 l-6 18 l-6 -18 Z" fill="#b3402e"/>
+<path d="M96 174 l-6 -18 l6 0 l6 0 Z" fill="#55585d" transform="translate(0,-18)"/>
+<circle cx="96" cy="156" r="4" fill="#b08a35"/>
+</svg>
